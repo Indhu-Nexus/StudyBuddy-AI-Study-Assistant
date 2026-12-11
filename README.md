@@ -35,7 +35,18 @@ This project connects to Google's Gemini API to generate responses to student qu
    `python main.py`
 
 ## Usage
-Run the application and enter a study-related question. Type `quit` to exit.
+1. Run the application using `python main.py`.
+2. Select a subject from the available options:
+   - Python
+   - DBMS
+   - Cybersecurity
+   - General Studies
+3. Enter a study-related question.
+4. StudyBuddy generates an AI-powered response.
+5. Type `quit` to exit the application.
 
 ## Security
 The `.env` file containing the API key is excluded from Git using `.gitignore`. Never upload or share your actual API key.
+
+## Optional Enhancement
+Implemented subject-based responses so students can select a subject at startup and receive more focused explanations.
