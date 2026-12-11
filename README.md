@@ -8,6 +8,7 @@ This project connects to Google's Gemini API to generate responses to student qu
 
 ## Features
 - Answers study-related questions.
+- Supports subject selection (Python, DBMS, Cybersecurity, General Studies).
 - Uses Google Gemini API.
 - Loads the API key securely using environment variables.
 - Supports continuous terminal-based conversations.
